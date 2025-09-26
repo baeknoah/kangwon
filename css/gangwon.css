@@ -1,0 +1,104 @@
+@charset "utf-8";
+
+* {margin:0; padding:0; box-sizing: border-box;}
+html, body {color:#333;}
+img {display: block; max-width: 100%;}
+a {color:#333; text-decoration: none;}
+
+#layout {
+    width:1200px; height:700px; margin:auto; border:1px dashed pink;
+    position: relative;
+}
+/*******************/
+header {
+    height:100px; 
+    display: flex; justify-content: space-between;
+    align-items: center;
+}
+header ul {
+    display: flex;
+    list-style: none;
+}
+header li {
+    position: relative;
+}
+header ul a {
+    display: block;
+}
+.mainMenu {
+    padding:10px 60px; 
+    font-size:1.05rem; font-weight: bold;
+}
+.mainMenu:hover {
+    background:#0066ad ; color:white;
+}
+.subMenu {
+    position: absolute; width:100%; background: white;
+    box-shadow: 0 2px 2px rgba(0,0,0,0.5);
+    text-align: center;
+    height:0; overflow: hidden; transition: 0.3s;
+    z-index: 1;
+}
+.subMenu a {
+    padding:7px;
+}
+.subMenu a:hover {
+    background: #0066ad; color:white;
+}
+/*상단 메뉴 호버 */
+header li:hover .subMenu {
+    height:130px; padding:10px;
+}
+/*******************/
+#slideArea {
+    height:300px; 
+}
+#slideArea h2 {display: none;}
+#slide a {
+    position: absolute; transition: opacity 1s;
+}
+/*******************/
+main {height:200px; display: flex; padding-top: 20px; overflow: hidden;}
+main h2{width: 0; height: 0; margin: 0; overflow: hidden; z-index: -2;}
+/*******************/
+#nogel {flex: 1;}
+#nogel> nav {display: flex; align-items: flex-end; border-bottom: 2px solid #444;}
+#nogel button {background: #777; padding: 3px 10px; border: 1px solid #444;
+border-top-left-radius: 5px; border-top-right-radius: 5px; border-bottom: none;}
+#nogel button.active {background: #eee; padding-top: 10px;}
+#nogel> div {position: relative;}
+
+#notice {position: absolute; width: 100%; line-height: 170%; padding-top: 10px; }
+#notice span {float: right;}
+#notice a:hover {color: #0066ad; text-decoration: underline;}
+
+#gallery {position: absolute; width: 100%; display: flex; padding-top: 10px; justify-content: center; display: none;}
+#gallery a {margin: 8px;}
+
+#banner {flex: 1;  margin: 0 59px;}
+#quick {flex: 1; }
+
+footer {height:100px; background: #ddd; display: flex; justify-content: space-between; align-items: center; padding: 10px 20px;}
+footer a:hover {color: white; text-decoration: underline;}
+footer p {padding-right: 200px; margin-top: 5px;}
+/* footer nav {background: pink;} */
+footer nav a {margin-right: 60px; font-size: 1.3rem;}
+footer p { font-size: 1.3rem;}
+
+/*******************/
+#popup {
+    width:600px; height:400px; background: white; 
+    position: absolute; top:110px; left:300px;
+    box-shadow: 0 0 10px black;
+    border-radius:20px;  /**************************/ display: none; 
+    padding: 30px;
+    line-height: 170%;
+}
+#popup button {
+        float: right; padding: 10px;
+}
+#popup h3 {
+        padding-bottom: 20px;
+        font-size: 2rem;
+}
+#popup p {font-size: 1.5rem;}
